@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+
+    <node name="serial_demo" pkg="serial_demo" exec="serial_demo_node" output="screen"/>
+
+</launch>
+
+

@@ -1,0 +1,11 @@
+# ROS2编译产物
+build/
+install/
+log/
+# IDE/系统缓存
+.vscode/
+.idea/
+.DS_Store
+*.swp
+# 其他临时文件
+*.log

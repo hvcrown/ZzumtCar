@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>can_sim_demo</name>
+  <version>0.0.0</version>
+  <description>Can simulation demo package</description>
+  
+  <maintainer email="nvidia@todo.todo">nvidia</maintainer>
+  <license>TODO: License declaration</license>
+
+  <depend>rclpy</depend>
+  <exec_depend>python-can</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,10 @@
+int32 weekno
+float64 secondofweek
+float64 gyro_x
+float64 gyro_y
+float64 gyro_z
+float64 acce_x
+float64 acce_y
+float64 acce_z
+float64 temp
+int32 reserve

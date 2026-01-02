@@ -1,0 +1,9 @@
+float64 gpsweeksecs
+int32 gnssstatus
+float64 heading
+float64 lat
+float64 lon
+float64 alt
+float64 xigema_lat
+float64 xigema_lon
+float64 xigema_alt
