@@ -1,0 +1,23 @@
+# ROS2 编译产物
+build/
+install/
+log/
+# Python 临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# IDE/编辑器缓存
+.vscode/
+.idea/
+.DS_Store
+# 系统临时文件
+*.swp
+*.swo
+# 自定义日志/数据文件
+*.log
+data/
+# ROS2 自定义缓存
+*.db
+# 忽略整个LivoxViewer2文件夹）：
+src/livox_ros_driver2/LivoxViewer2\ for\ Ubuntu\ v2.3.0/
